@@ -1,0 +1,4 @@
+config.txt
+server.txt
+bot.db*
+__pycache__/
